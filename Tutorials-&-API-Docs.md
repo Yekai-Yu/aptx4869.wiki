@@ -5,7 +5,9 @@
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript
 
 ## NodeJS:
-> Node.js is a runtime environment used for executing JavaScript code outside of a browser.
+> Node.js is a runtime environment used for executing JavaScript code outside of a browser. 
+
+> Non-blocking I/O means NodeJS runs asynchronously, everything runs in only one single thread, so it is fast for light weight project, which doesn't require heavy computation or multi-threading things. In that case, Java maybe better.
 ### Tutorial
 - https://www.w3schools.com/nodejs/default.asp
 ### Node API references
