@@ -5,6 +5,8 @@
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript
 
 ## NodeJS:
+> Node.js is a runtime environment used for executing JavaScript code outside of a browser.
+### Tutorial
 - https://www.w3schools.com/nodejs/default.asp
-### node API references
+### Node API references
 - https://nodejs.org/dist/latest-v12.x/docs/api/documentation.html
