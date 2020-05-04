@@ -3,26 +3,30 @@
 ### User collection
 Basics:
 * UserId:generated
-* UserPWD:string
-* UserName:string
-* UserPreference:string
-* UserRating:num -> cummulated
-* RatingCount:num
-* PostInvolvedCount:num
-* UserPostHistory?:arr[num] -> arr of post id(s)
+* UserName:String
+* UserPreference:String
+* UserRating:Number -> cummulated
+* RatingCount:Number
+* PostInvolvedCount:Number
+* UserPostHistory?:arr[Number] -> arr of post id(s)
 * ...
+
+### UserAuthentication collection
+* ID:Number
+* Name:String
+* Password: String
 
 ### Post collection
 * PostId:generated
-* PlaceName:string
-* DishesWanted:arr[string]
-* PriceRange:string
-* PlaceAddress:string
-* MeetingAddress:string
-* WantedPPL:string -> (> < = etc..)
-* Participants:arr[num] -> user id(s)
-* CommentsOnPlace:arr[num] -> arr of comment id(s)
-* RatingOnPlace:num -> avg by all participant
+* PlaceName:String
+* DishesWanted:arr[String]
+* PriceRange:String
+* PlaceAddress:String
+* MeetingAddress:String
+* WantedPPL:String -> (> < = etc..)
+* Participants:arr[Number] -> user id(s)
+* CommentsOnPlace:arr[Number] -> arr of comment id(s)
+* RatingOnPlace:Number -> avg by all participant
 * ...
 
 ### Comment collection
