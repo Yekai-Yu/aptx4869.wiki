@@ -13,6 +13,8 @@ Basics:
 ### Post collection
 * PostId:generated
 * PlaceName:string
+* DishesWanted:arr[string]
+* PriceRange:string
 * PlaceAddress:string
 * MeetingAddress:string
 * WantedPPL:string -> (> < = etc..)
