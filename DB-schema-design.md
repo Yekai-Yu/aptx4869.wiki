@@ -8,7 +8,7 @@ Basics:
 * UserRating:Number -> cummulated
 * RatingCount:Number
 * PostInvolvedCount:Number
-* UserPostHistory?:arr[Number] -> arr of post id(s)
+* ~~UserPostHistory?:arr[Number] -> arr of post id(s)~~ -> can be queried by Post collection, otherwise will explode user
 * ...
 
 ### UserAuthentication collection
