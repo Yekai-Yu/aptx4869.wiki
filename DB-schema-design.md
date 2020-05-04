@@ -1,0 +1,25 @@
+# MongoDB
+
+### User collection
+Basics:
+* UserId:generated
+* UserPWD:string
+* UserName:string
+* UserPreference:string
+* UserRating:num
+* UserPostHistory?:arr[num] -> arr of post id(s)
+* ...
+
+### Post collection
+* PostId:generated
+* PlaceName:string
+* PlaceAddress:string
+* MeetingAddress:string
+* WantedPPL:string -> (> < = etc..)
+* Participant:arr[num] -> user id(s)
+* CommentsOnPlace:arr[num] -> arr of comment id(s)
+
+### Comment collection
+* CommentId:generated
+* UserId:num
+* Comment:string
