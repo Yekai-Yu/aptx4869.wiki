@@ -1,5 +1,5 @@
 ## Project reference
-https://github.com/bailicangdu/node-elm/tree/master/models
+https://github.com/bailicangdu/node-elm/
 
 ## JS:
 ### Tutorial
