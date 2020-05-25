@@ -19,6 +19,7 @@ Basics:
 
 ### Post collection
 * PostId:generated
+* PostDate: Date
 * UserId: Number
 * RestuarantName:String
 * Latitude: Number
@@ -34,7 +35,15 @@ Basics:
 * RestRating:Number -> avg by all participants
 * ...
 
-### Comment collection
+### RestComment collection
 * CommentId:generated
-* UserId:num
-* Comment:string
+* PostId: Number
+* UserId: Number
+* Comment: String
+
+### UserComment collection
+* CommentId:generated
+* PostId: Number
+* CommenterId: Number
+* CommenteeId: Number
+* Comment: String
