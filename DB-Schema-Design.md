@@ -21,12 +21,9 @@ Basics:
 * PostId:generated
 * PostDate: Date
 * UserId: Number
-* RestuarantName:String
-* Latitude: Number
-* Longitude: Number -> Future GMap API use
+* RestId: Number
 * DishesWanted:arr[String]
 * PriceRange:String
-* PlaceAddress:String
 * MeetingAddress:String
 * MinWantedPPL:Number
 * MaxWantedPPL:Number
@@ -35,10 +32,19 @@ Basics:
 * RestRating:Number -> avg by all participants
 * ...
 
+### Restaurant Collection
+* RestId: Generated
+* RestName: String
+* PlaceAddress: String
+* Rate: Number
+* Latitude: Number
+* Longitude: Number -> Future GMap API use
+
 ### RestComment collection
 * CommentId:generated
 * PostId: Number
 * UserId: Number
+* RestId: Number
 * Comment: String
 
 ### UserComment collection
