@@ -4,29 +4,34 @@
 Basics:
 * UserId:generated
 * UserName:String
-* UserPreference:String
-* UserRating:Number -> cummulated
+* UserPreference:arr[String]
+* UserRating:Number -> cumulated, avg
 * RatingCount:Number
 * PostInvolvedCount:Number
 * ~~UserPostHistory?:arr[Number] -> arr of post id(s)~~ -> can be queried by Post collection, otherwise will explode user
 * ...
 
 ### UserAuthentication collection
-* ID:Number
+* ID:Number Unique
 * Name:String
+* Email: String:email
 * Password: String
 
 ### Post collection
 * PostId:generated
-* PlaceName:String
+* UserId: Number
+* RestuarantName:String
+* Latitude: Number
+* Longitude: Number -> Future GMap API use
 * DishesWanted:arr[String]
 * PriceRange:String
 * PlaceAddress:String
 * MeetingAddress:String
-* WantedPPL:String -> (> < = etc..)
+* MinWantedPPL:Number
+* MaxWantedPPL:Number
 * Participants:arr[Number] -> user id(s)
-* CommentsOnPlace:arr[Number] -> arr of comment id(s)
-* RatingOnPlace:Number -> avg by all participant
+* CommentsOnRest:arr[Number] -> arr of comment id(s)
+* RestRating:Number -> avg by all participants
 * ...
 
 ### Comment collection
