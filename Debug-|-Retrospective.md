@@ -1,10 +1,14 @@
 ## import...from... OR require()
-import is ES syntax
-require is CommonJS syntax
+
+_import_ is ES syntax
+
+_require_ is CommonJS syntax
+
 Looks like NodeJS is using CommonJS...correct me if I am wrong
 
 ### continuing
-export default OR module.exports()
+_export default_ OR _module.exports()_
+
 ...Still confusing, but similarly:
 - export default -> ES
 - module.exports() -> CommonJS/NodeJS
