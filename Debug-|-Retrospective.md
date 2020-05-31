@@ -12,3 +12,8 @@ _export default_ OR _module.exports()_
 ...Still confusing, but similarly:
 - export default -> ES
 - module.exports() -> CommonJS/NodeJS
+
+
+## function, async function
+
+same thing?
