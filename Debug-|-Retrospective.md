@@ -17,3 +17,5 @@ _export default_ OR _module.exports()_
 ## function, async function
 
 same thing?
+
+How do you declare function, do you want to encapsulate em into a class?
