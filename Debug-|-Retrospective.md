@@ -1,10 +1,10 @@
 ## import...from... OR require()
 
-_import_ is ES syntax
+_import_ is (since) ES6 syntax
 
 _require_ is CommonJS syntax
 
-Looks like NodeJS is using CommonJS...correct me if I am wrong
+Looks like NodeJS is using CommonJS (old)
 
 ### continuing
 _export default_ OR _module.exports()_
@@ -13,7 +13,7 @@ _export default_ OR _module.exports()_
 - export default -> ES
 - module.exports() -> CommonJS/NodeJS
 
-
+NodeJS is supporting pretty old version of JS syntax, so ES6 syntax is not supported yet.
 ## function, async function
 
 same thing?
